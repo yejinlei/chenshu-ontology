@@ -18,23 +18,15 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "benji",
-      "本纪"
-    ],
-    [
-      "shu",
-      "书"
-    ],
-    [
       "juan",
       "卷"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 102 篇目录",
+  "catalogTitle": "共 115 篇目录",
   "readerTabLabel": "篇",
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 102,
+  "totalChapters": 115,
   "totalVolumes": 36,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "二十四史中卷帙最简之一，记陈五帝。",
